@@ -13,7 +13,7 @@ Checked on November 12, 2026. This is a development handoff, not a release appro
 
 ## Remaining before release
 
-- Designate a release version and a new build number. The project remains at 1.0.0 (12), and build 12 has already been uploaded.
+- The project is set to version 1.1.0 (14). Build 14 was uploaded for App Store distribution on December 29, 2026; processing and external TestFlight availability must be verified.
 - Produce and validate a distribution-signed export for TestFlight when the release candidate is designated. The verified archive uses development signing.
 - Verify notification delivery, haptics, authorization changes, and the completed/overdue transitions on an Apple Watch. Verify rectangular, circular, and inline widget families, including transitions while the app is closed.
 - Run the five App Intents from supported Siri or Shortcuts entry points and confirm persistence, notifications, and widget updates. Metadata extraction alone does not verify runtime behavior.
