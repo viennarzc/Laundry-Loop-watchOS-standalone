@@ -1,0 +1,10 @@
+Keep laundry moving with a washer and dryer timer made for Apple Watch. Start a cycle in a few taps, check its status at a glance, and get reminders when it is time to move your clothes.
+
+• Start washer or dryer cycles with your saved default times, or choose a custom duration.
+• Pick Gentle, Standard, or Persistent reminders to suit your routine.
+• See when a cycle is completed or overdue, then start the dryer, snooze, or finish.
+• Check your cycle from the Smart Stack or a watch face complication.
+• Pause, resume, add time, or restart a cycle from your wrist.
+• Use the app offline, without an account or an iPhone companion app.
+
+Laundry Loop keeps your washer and dryer routines close at hand.

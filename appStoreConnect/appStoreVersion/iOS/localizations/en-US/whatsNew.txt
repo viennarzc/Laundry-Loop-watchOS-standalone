@@ -1,0 +1,5 @@
+Choose how Laundry Loop reminds you with Gentle, Standard, and Persistent reminder profiles.
+
+Completed and overdue cycles are easier to see on your watch and in widgets. After a wash, start your dryer, snooze the reminder, or finish the cycle.
+
+This update also improves notification guidance and reliability.
