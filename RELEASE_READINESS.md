@@ -1,6 +1,12 @@
 # Laundry Loop next-release verification
 
-Checked on November 12, 2026. This is a development handoff, not a release approval.
+## Release status — December 30, 2026
+
+- App Store Connect reports version 1.1.0 **Ready for Sale**, with build 15 attached and processing state Valid. Automatic release after approval was selected.
+- An independent public storefront lookup was unavailable during this check, so the visible version and territory availability have not been independently verified.
+- The user reported that the app runs on their Apple Watch. Full device checks for notification delivery, haptics, widgets, and Siri/Shortcuts remain unverified.
+
+The following sections record the November 12, 2026 development verification and outstanding follow-up; release-preparation details are historical.
 
 ## Verified
 
@@ -11,14 +17,13 @@ Checked on November 12, 2026. This is a development handoff, not a release appro
 - A local watchOS device archive succeeded using Xcode because Bitrig does not support that device build destination. Its app and widget contain both privacy manifests and matching app-group entitlements, and `codesign --verify --deep --strict` passed outside the sandbox. The archive uses an Apple Development signing identity; it is not a distribution-signed export.
 - The built-in watch simulator displayed the profile selector and the running rectangular Smart Stack widget. The widget model's Completed and Overdue transitions were exercised by unit tests.
 
-## Remaining before release
+## Historical release checklist and outstanding follow-up
 
-- The project is set to version 1.1.0 (14). Build 14 was uploaded for App Store distribution on December 29, 2026; processing and external TestFlight availability must be verified.
-- Produce and validate a distribution-signed export for TestFlight when the release candidate is designated. The verified archive uses development signing.
+- Build 15 superseded the earlier build 14 and is attached to the released 1.1.0 version.
 - Verify notification delivery, haptics, authorization changes, and the completed/overdue transitions on an Apple Watch. Verify rectangular, circular, and inline widget families, including transitions while the app is closed.
 - Run the five App Intents from supported Siri or Shortcuts entry points and confirm persistence, notifications, and widget updates. Metadata extraction alone does not verify runtime behavior.
 - Interview 8–10 users and validate the Standard profile's 15-minute follow-up before treating its timing as research-backed.
-- Upload a new candidate when requested, verify processing and TestFlight availability, run the release smoke checks, and recheck App Store Connect metadata and release settings.
+- Run release smoke checks and verify TestFlight availability separately if needed.
 
 ## App Store Connect snapshot
 
